@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hallo World! I'm Aditya 👋
 
 <!--
 **adtyaptra316-sudo/adtyaptra316-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🌱 I’m currently learning DataWarehouse using PostgreSQL
