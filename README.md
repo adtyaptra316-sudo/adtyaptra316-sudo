@@ -1,13 +1,24 @@
-# 💫 About Me:
-Hai guys, I am Aditya from Indonesia and I am Data Enthusiast.
-I’m currently learning Data Engineer
+# Hi 👋, I'm Aditya Eka Putra (Adit)
+### Data Enthusiast | SQL & Data Warehousing
 
+I'm an aspiring data professional who enjoys working with databases, modeling data, and uncovering insights from complex datasets. 
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adityaep10) 
+---
 
-# 💻 Tech Stack:
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+### 🛠️ Tech Stack & Skills
+* **Databases:** PostgreSQL, MySQL
+* **Core Skills:** SQL, Data Warehousing, Data Modeling, Exploratory Data Analysis (EDA), Data Quality Checks
 
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 📊 What I'm Currently Working On
+* 🏗️ Building **Data Warehouse** projects using PostgreSQL with multi-layered architectures (Bronze/Silver/Gold).
+* 🔍 Conducting **Exploratory Data Analysis (EDA)** on Kaggle datasets to solve business queries.
+* 🛡️ Writing data quality and integrity checks to ensure clean analytical tables.
+
+---
+
+### 🎯 Career Goals
+I’m actively looking for entry-level opportunities in **Data Analytics, Data Engineering, or BI**. 
+
+📫 **How to reach me:** [[Insert your LinkedIn link here](https://www.linkedin.com/in/aditya-eka-putra316/)]
