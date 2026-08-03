@@ -21,4 +21,4 @@ I'm an aspiring data professional who enjoys working with databases, modeling da
 ### 🎯 Career Goals
 I’m actively looking for entry-level opportunities in **Data Analytics, Data Engineering, or BI**. 
 
-📫 **How to reach me:** [[Insert your LinkedIn link here](https://www.linkedin.com/in/aditya-eka-putra316/)]
+📫 **How to reach me:** [[LinkedIn aditya eka putra](https://www.linkedin.com/in/aditya-eka-putra316/)]
